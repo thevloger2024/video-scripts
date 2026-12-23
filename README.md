@@ -57,6 +57,7 @@ Audio is a first-class part of every audiovisual script. A complete production p
 - [Acceptance criteria](docs/11_ACCEPTANCE_CRITERIA.md)
 - [Decision log](docs/12_DECISION_LOG.md)
 - [Change log](docs/13_CHANGELOG.md)
+- [Original script library — 50 scripts](scripts/README.md)
 - [Script templates](templates/)
 
 ## Project boundaries
