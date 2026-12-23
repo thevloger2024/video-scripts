@@ -28,3 +28,13 @@ Suspense beat map, scene list, visual/audio cue sheet and atmosphere-focused pro
 
 ## Required hand-off
 A numbered script, runtime estimate, scene/shot plan, image/video prompts where needed, audio cue sheet and review status. Use shared templates in templates/.
+
+## 50-story video library
+
+- [Story index — H001 to H050](STORY-INDEX.md)
+- [Canonical story and scene packs — 50 stories / 250 scene blocks](STORIES/HORROR-50-STORIES.md)
+- [AI video production bible](AI-VIDEO-PRODUCTION-BIBLE.md)
+- [Universal AI agent instructions](AI-AGENT-INSTRUCTIONS.md)
+- [Single-scene and next-scene continuity protocol](SCENE-CONTINUATION-PROTOCOL.md)
+
+**Picture rule:** finished video frames contain no captions, subtitles, titles, overlays, logos, watermarks, readable signage/screens or other text. All dialogue, narration, voices, music, ambience and sound effects are audio-only. Use stable IDs such as `H014-S02` for a single scene and `H014` with `FULL_STORY` for the complete story.
