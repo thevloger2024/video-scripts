@@ -1,6 +1,6 @@
 # MARK 36 — Acceptance Criteria
 
-The documentation foundation is accepted when:
+The documentation foundation and starter library are accepted when:
 - [ ] Root README explains project purpose and navigation.
 - [ ] Agent and change-control instructions are present.
 - [ ] Safety and rights rules apply across every department.
@@ -15,6 +15,9 @@ The documentation foundation is accepted when:
 - [ ] Internal Markdown links resolve to existing files.
 - [ ] No secrets, credentials or unapproved integrations were added.
 - [ ] No other MARK project's repository or workflow was changed.
+- [ ] The starter script library contains 50 numbered original samples and a catalogue index.
+- [ ] Every script has a department, format/runtime label, scene/dialogue or narration, visual direction and audio notes.
+- [ ] Factual, documentary, interview, history, travel and product scripts have explicit verification/permission notes.
 
 ## Validation status
 This foundation is documentation-only. Run repository tree and Markdown link validation after files are written. No media generation, paid provider action, API integration, application build or publishing test is part of this setup.

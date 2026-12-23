@@ -59,6 +59,7 @@ Audio is a first-class part of every audiovisual script. A complete production p
 - [Change log](docs/13_CHANGELOG.md)
 - [Horror story index — 50 video-ready stories](departments/horror/STORY-INDEX.md)
 - [Horror AI video production bible](departments/horror/AI-VIDEO-PRODUCTION-BIBLE.md)
+- [Original script library — 50 scripts](scripts/README.md)
 - [Script templates](templates/)
 
 ## Project boundaries

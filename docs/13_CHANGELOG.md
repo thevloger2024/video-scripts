@@ -21,3 +21,9 @@ Record significant project changes here. Include relevant commit or pull request
 - Updated Horror README and decision log to point to the canonical library and production workflow.
 - Scope is documentation and production prompts only. No provider integration was made and no videos were rendered or visually/audio QA-tested in this change.
 - Validation performed: parsed the canonical story library and counted exactly 50 story headings and 250 scene headings before adding the index. Remote file/Markdown link checks and rendered-media QA remain to be completed in review.
+## 2026-12-23 — Added 50 original sample scripts
+- Added 50 original Hindi sample scripts across 20 creative department folders.
+- Included micro/short-form scripts, multi-scene episode drafts, educational explainers, music-video drafts, and documentary/interview formats.
+- Added a searchable catalogue at scripts/README.md.
+- Scripts include scene/dialogue, visual direction and audio notes; documentary, historical, travel and product examples include fact-check, consent or claims caveats as appropriate.
+- No provider integration, paid generation, public publishing or unrelated project workflow was changed.
