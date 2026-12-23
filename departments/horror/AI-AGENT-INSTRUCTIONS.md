@@ -6,7 +6,7 @@ This document is the provider-neutral operating contract for Claude, Gemini, Cha
 
 1. Read `PROJECT_SAFETY_RULES.md`, `AGENTS.md`, `docs/03_AI_AGENT_AND_GENERATOR_MATRIX.md`, `departments/horror/README.md` and `AI-VIDEO-PRODUCTION-BIBLE.md`.
 2. Resolve the requested `H###` story ID and requested mode: `SINGLE_SCENE` or `FULL_STORY`.
-3. Read the complete canonical story file `STORIES/H###-*.md`. Never invent a story from the title alone.
+3. Read the complete canonical story library `departments/horror/STORIES/HORROR-50-STORIES.md`, then locate the exact `# H###` section and `## H###-S##` scene block. Never invent a story from the title alone.
 4. Read the character, voice, location, prop, palette and chronology locks.
 5. Verify what the selected provider can actually do today: script writing, image generation, video rendering, native audio, duration, aspect ratio, multi-shot support, references, export, region/account access and age restrictions.
 6. If the chosen agent only writes prompts or plans work, label its result as a prompt/script—not a rendered video. Route media rendering only to an actually available video model.
@@ -28,7 +28,7 @@ Keep any unavoidable environmental lettering blurred, blank or illegible.
 ## Single-scene mode
 
 When asked for a single scene:
-1. Read the canonical story file and find the exact requested scene ID (e.g. `H014-S02`).
+1. Read `departments/horror/STORIES/HORROR-50-STORIES.md` and find the exact story section and requested scene ID (e.g. `H014-S02`).
 2. Read the previous scene's ending/continuity hand-off and the requested scene's next-scene hand-off.
 3. Use the exact story canon. Keep faces, hair, costume, voice, props, geography, palette, weather and time-of-day unchanged unless the scene explicitly changes them.
 4. Generate only that scene. Do not add a recap, title, alternate ending or unrequested shot.
@@ -50,7 +50,7 @@ When the creator says “make the next scene”:
 ## Full-story mode
 
 When asked to generate the complete story:
-1. Read all five scene blocks in order plus the full canon.
+1. Read the requested story's `# H###` section and all five `## H###-S01` through `## H###-S05` scene blocks in order, plus its canon lock.
 2. Prepare one production manifest covering all scenes and all audio cues.
 3. Generate in sequence unless the provider can genuinely produce coherent multi-shot output while respecting scene boundaries.
 4. Keep character and voice references fixed across all scenes.
