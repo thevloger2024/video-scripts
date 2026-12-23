@@ -13,7 +13,7 @@ Record significant project changes here. Include relevant commit or pull request
 
 
 ## 2026-12-23 — Horror department: 50 scene-structured stories
-- Added `departments/horror/STORIES/HORROR-50-STORIES.md` with 50 original atmospheric horror/mystery stories (H001–H050), each containing five stable scene blocks (250 scene blocks total).
+- Added 50 individual canonical story files under `departments/horror/STORIES/` (H001–H050), each containing five stable scene blocks (250 scene blocks total); `HORROR-50-STORIES.md` is a concise collection overview and `STORY-INDEX.md` links directly to each file.
 - Each scene includes a cinematic visual prompt, Hindi dialogue marked AUDIO ONLY, music/ambience/SFX direction, and continuity hand-off to the next scene.
 - Added `departments/horror/STORY-INDEX.md` for lookup by stable Story ID and Scene ID.
 - Added/updated the AI video production bible, universal AI-agent instructions, and scene-continuation protocol for single-scene and full-story workflows.
