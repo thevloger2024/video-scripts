@@ -32,7 +32,7 @@ A numbered script, runtime estimate, scene/shot plan, image/video prompts where 
 ## 50-story video library
 
 - [Story index — H001 to H050](STORY-INDEX.md)
-- [Canonical story and scene packs — 50 stories / 250 scene blocks](STORIES/HORROR-50-STORIES.md)
+- [50-story collection overview](STORIES/HORROR-50-STORIES.md) — individual canonical story files are linked in the index.
 - [AI video production bible](AI-VIDEO-PRODUCTION-BIBLE.md)
 - [Universal AI agent instructions](AI-AGENT-INSTRUCTIONS.md)
 - [Single-scene and next-scene continuity protocol](SCENE-CONTINUATION-PROTOCOL.md)
