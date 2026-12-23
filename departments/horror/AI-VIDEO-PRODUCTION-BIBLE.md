@@ -1,7 +1,7 @@
 # Horror Department — AI Video Production Bible
 
 **Department:** Horror  
-**Library:** 100 original, scene-structured stories (H001–H100)  
+**Library:** 150 original, scene-structured stories (H001–H150)  
 **Default language:** Hindi dialogue/narration; visual prompts may use clear English for model adherence.  
 **Default cut:** Five scenes per story; target 60–90 seconds unless a brief selects another duration.  
 **Safety tone:** Atmospheric, suspenseful, mystery-led and non-graphic.
