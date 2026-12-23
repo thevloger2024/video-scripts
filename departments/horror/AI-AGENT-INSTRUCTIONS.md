@@ -114,6 +114,7 @@ Return a compact report outside the video:
 
 ```text
 MARK 36 HORROR — READ THE REPOSITORY CANON FIRST.
+Open departments/horror/STORY-INDEX.md and resolve the individual story file for the requested Story ID.
 Story ID: [H001–H050]
 Mode: [SINGLE_SCENE / FULL_STORY]
 Requested scene: [H###-S## or ALL]
@@ -122,8 +123,8 @@ Picture rule: VISUALS ONLY. Absolutely no captions, subtitles, titles,
 text overlays, UI, logos, watermarks, readable text or credits in any frame.
 Audio: include exact dialogue/VO, consistent character voices, music,
 ambience and timed sound effects. No improvised lines.
-Read the story file, the requested scene, previous-scene hand-off and
-next-scene hand-off before generation. Preserve all canon and end on the
+Read the complete individual story file, the requested scene, previous-scene hand-off and
+next-scene opening before generation. Preserve all canon and end on the
 required continuity frame. Verify your actual video-rendering capability.
 If you cannot render video, return a clearly labelled prompt package only.
 ```
