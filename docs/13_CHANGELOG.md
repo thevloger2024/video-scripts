@@ -27,3 +27,11 @@ Record significant project changes here. Include relevant commit or pull request
 - Added a searchable catalogue at scripts/README.md.
 - Scripts include scene/dialogue, visual direction and audio notes; documentary, historical, travel and product examples include fact-check, consent or claims caveats as appropriate.
 - No provider integration, paid generation, public publishing or unrelated project workflow was changed.
+
+
+## 2026-12-23 — Horror department expansion: H051–H100
+- Added 50 new individual canonical story files (H051–H100), each with five scene blocks, giving the department 100 stories and 500 scenes total.
+- Each new scene includes a cinematic visual prompt, exact Hindi dialogue marked AUDIO ONLY, voice direction, music, ambience, timed sound effects, continuity in/out, next-scene opening and a no-text negative prompt.
+- Updated the story index with direct links to all 100 canonical story files.
+- Updated the collection overview, production bible, universal agent instructions, continuation protocol and Horror README to use the H001–H100 range.
+- No existing H001–H050 story file was changed. No model integration or video rendering was performed; generated media QA remains pending.
