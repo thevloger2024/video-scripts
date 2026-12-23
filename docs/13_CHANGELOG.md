@@ -10,3 +10,14 @@ Record significant project changes here. Include relevant commit or pull request
 - Added official provider source links and capability caveats.
 - No runtime application, API integration, subscription, automated media generation or publishing workflow was added.
 - GitLab counterpart was not created because the available GitLab connection did not expose a project-creation action; syncing is pending an accessible MARK 36 GitLab project.
+
+
+## 2026-12-23 — Horror department: 50 scene-structured stories
+- Added `departments/horror/STORIES/HORROR-50-STORIES.md` with 50 original atmospheric horror/mystery stories (H001–H050), each containing five stable scene blocks (250 scene blocks total).
+- Each scene includes a cinematic visual prompt, Hindi dialogue marked AUDIO ONLY, music/ambience/SFX direction, and continuity hand-off to the next scene.
+- Added `departments/horror/STORY-INDEX.md` for lookup by stable Story ID and Scene ID.
+- Added/updated the AI video production bible, universal AI-agent instructions, and scene-continuation protocol for single-scene and full-story workflows.
+- Enforced no on-screen text: no captions, subtitles, titles, overlays, logos, watermarks, readable signs/screens, UI or credits. Dialogue, narration, music, ambience and effects remain in audio only.
+- Updated Horror README and decision log to point to the canonical library and production workflow.
+- Scope is documentation and production prompts only. No provider integration was made and no videos were rendered or visually/audio QA-tested in this change.
+- Validation performed: parsed the canonical story library and counted exactly 50 story headings and 250 scene headings before adding the index. Remote file/Markdown link checks and rendered-media QA remain to be completed in review.
