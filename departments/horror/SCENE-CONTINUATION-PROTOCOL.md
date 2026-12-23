@@ -6,7 +6,7 @@ A creator must be able to generate Scene 01 now and request Scene 02 later—eve
 
 ## Stable ID format
 
-- Story: `H001` … `H100`
+- Story: `H001` … `H150`
 - Scene: `H001-S01` … `H001-S05`
 - Optional provider shot split: `H001-S03-A`, `H001-S03-B`
 - Render file example: `H001_S02_gemini_take01.mp4`
@@ -16,7 +16,7 @@ Never renumber an existing scene without updating the index and all references.
 
 ## Repository lookup
 
-Each story has its own canonical file under `departments/horror/STORIES/`. Use `departments/horror/STORY-INDEX.md` to map the Story ID to its exact filename. Open that one story file and read its canon lock plus five scene blocks (`H###-S01` through `H###-S05`). The combined `HORROR-50-STORIES.md` file is only a collection overview for all 100 stories; do not treat it as the source of truth for scene prompts.
+Each story has its own canonical file under `departments/horror/STORIES/`. Use `departments/horror/STORY-INDEX.md` to map the Story ID to its exact filename. Open that one story file and read its canon lock plus five scene blocks (`H###-S01` through `H###-S05`). The combined `HORROR-50-STORIES.md` file is only a collection overview for all 150 stories; do not treat it as the source of truth for scene prompts.
 
 ## Required continuity record
 
