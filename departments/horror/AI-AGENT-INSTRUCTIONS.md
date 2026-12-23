@@ -115,7 +115,7 @@ Return a compact report outside the video:
 ```text
 MARK 36 HORROR — READ THE REPOSITORY CANON FIRST.
 Open departments/horror/STORY-INDEX.md and resolve the individual story file for the requested Story ID.
-Story ID: [H001–H100]
+Story ID: [H001–H150]
 Mode: [SINGLE_SCENE / FULL_STORY]
 Requested scene: [H###-S## or ALL]
 Output language: Hindi unless the story file says otherwise.
