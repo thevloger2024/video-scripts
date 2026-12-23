@@ -4,7 +4,7 @@ This document is the provider-neutral operating contract for Claude, Gemini, Cha
 
 ## Before doing anything
 
-1. Read `PROJECT_SAFETY_RULES.md`, `AGENTS.md`, `docs/03_AI_AGENT_AND_GENERATOR_MATRIX.md`, `departments/horror/README.md` and `AI-VIDEO-PRODUCTION-BIBLE.md`.
+1. Read `PROJECT_SAFETY_RULES.md`, `AGENTS.md`, `docs/03_AI_AGENT_AND_GENERATOR_MATRIX.md`, `departments/horror/README.md` and `departments/horror/AI-VIDEO-PRODUCTION-BIBLE.md`.
 2. Resolve the requested `H###` story ID and requested mode: `SINGLE_SCENE` or `FULL_STORY`.
 3. Open `departments/horror/STORY-INDEX.md`, resolve the exact story file for the requested `H###` ID, then read that complete `departments/horror/STORIES/H###-*.md` file. Never invent a story from the title alone.
 4. Read the character, voice, location, prop, palette and chronology locks.
