@@ -35,3 +35,11 @@ Record significant project changes here. Include relevant commit or pull request
 - Updated the story index with direct links to all 100 canonical story files.
 - Updated the collection overview, production bible, universal agent instructions, continuation protocol and Horror README to use the H001–H100 range.
 - No existing H001–H050 story file was changed. No model integration or video rendering was performed; generated media QA remains pending.
+
+
+## 2026-12-23 — Horror department expansion: H101–H150
+- Added 50 individual canonical story files (H101–H150), each with five ordered scenes: 250 added scene blocks and 150 stories / 750 scenes total.
+- Every scene includes cinematic visuals, exact Hindi dialogue marked AUDIO ONLY, consistent voice direction, music, ambience, timed SFX, continuity in/out, next-scene hand-off and mandatory no-text negative prompt.
+- Updated the direct-link index, collection overview, production bible, AI-agent instructions, continuation protocol and Horror README to H001–H150.
+- Existing H001–H100 story files remain untouched.
+- No provider/API integration or video rendering was performed; generated-media visual/audio QA remains pending.
