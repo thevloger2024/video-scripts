@@ -16,3 +16,5 @@
 | 2026-12-23 | Use a consolidated story library plus a searchable ID index | Make scene continuation reliable across chats and agents without relying on chat memory or scattered files | Accepted |
 
 | 2026-12-23 | Expand the Horror Department to 100 canonical stories (H001–H100) | Give creators a larger, consistently indexed library while preserving the five-scene generation and continuation workflow | Accepted |
+
+| 2026-12-23 | Expand Horror to 150 canonical stories (H001–H150) | Add 50 independent story packs while preserving five-scene continuity, audio-first production and the no-on-screen-text rule | Accepted |
