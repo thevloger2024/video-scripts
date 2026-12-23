@@ -10,3 +10,7 @@
 | 2026-12-23 | Treat provider capability as time-sensitive | Models, plans, regions, age rules and access change | Accepted |
 | 2026-12-23 | Do not assume provider integrations or free quotas | Listing a tool is not proof of account access or integration | Accepted |
 | 2026-12-23 | Keep GitHub and GitLab as separate remotes for the same project | Preserve cross-host representation without mixing projects | Accepted |
+
+| 2026-12-23 | Add a 50-story horror library with five stable scene IDs per story | Enable single-scene and full-story video workflows across different AI agents while keeping one canonical story source | Accepted |
+| 2026-12-23 | Enforce visual-only frames with no on-screen text and audio-only dialogue/narration | Preserve the requested clean cinematic output and keep voice, music, ambience and SFX in the audio mix | Accepted |
+| 2026-12-23 | Use a consolidated story library plus a searchable ID index | Make scene continuation reliable across chats and agents without relying on chat memory or scattered files | Accepted |

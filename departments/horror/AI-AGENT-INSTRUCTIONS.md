@@ -4,9 +4,9 @@ This document is the provider-neutral operating contract for Claude, Gemini, Cha
 
 ## Before doing anything
 
-1. Read `PROJECT_SAFETY_RULES.md`, `AGENTS.md`, `docs/03_AI_AGENT_AND_GENERATOR_MATRIX.md`, `departments/horror/README.md` and `AI-VIDEO-PRODUCTION-BIBLE.md`.
+1. Read `PROJECT_SAFETY_RULES.md`, `AGENTS.md`, `docs/03_AI_AGENT_AND_GENERATOR_MATRIX.md`, `departments/horror/README.md` and `departments/horror/AI-VIDEO-PRODUCTION-BIBLE.md`.
 2. Resolve the requested `H###` story ID and requested mode: `SINGLE_SCENE` or `FULL_STORY`.
-3. Read the complete canonical story file `STORIES/H###-*.md`. Never invent a story from the title alone.
+3. Open `departments/horror/STORY-INDEX.md`, resolve the exact story file for the requested `H###` ID, then read that complete `departments/horror/STORIES/H###-*.md` file. Never invent a story from the title alone.
 4. Read the character, voice, location, prop, palette and chronology locks.
 5. Verify what the selected provider can actually do today: script writing, image generation, video rendering, native audio, duration, aspect ratio, multi-shot support, references, export, region/account access and age restrictions.
 6. If the chosen agent only writes prompts or plans work, label its result as a prompt/script—not a rendered video. Route media rendering only to an actually available video model.
@@ -28,7 +28,7 @@ Keep any unavoidable environmental lettering blurred, blank or illegible.
 ## Single-scene mode
 
 When asked for a single scene:
-1. Read the canonical story file and find the exact requested scene ID (e.g. `H014-S02`).
+1. Resolve the story file in `departments/horror/STORY-INDEX.md`, open `departments/horror/STORIES/H###-*.md`, then find the exact requested scene ID (e.g. `H014-S02`).
 2. Read the previous scene's ending/continuity hand-off and the requested scene's next-scene hand-off.
 3. Use the exact story canon. Keep faces, hair, costume, voice, props, geography, palette, weather and time-of-day unchanged unless the scene explicitly changes them.
 4. Generate only that scene. Do not add a recap, title, alternate ending or unrequested shot.
@@ -50,7 +50,7 @@ When the creator says “make the next scene”:
 ## Full-story mode
 
 When asked to generate the complete story:
-1. Read all five scene blocks in order plus the full canon.
+1. Read the requested story's individual canonical file and all five `## H###-S01` through `## H###-S05` scene blocks in order, plus its canon lock.
 2. Prepare one production manifest covering all scenes and all audio cues.
 3. Generate in sequence unless the provider can genuinely produce coherent multi-shot output while respecting scene boundaries.
 4. Keep character and voice references fixed across all scenes.
@@ -114,6 +114,7 @@ Return a compact report outside the video:
 
 ```text
 MARK 36 HORROR — READ THE REPOSITORY CANON FIRST.
+Open departments/horror/STORY-INDEX.md and resolve the individual story file for the requested Story ID.
 Story ID: [H001–H050]
 Mode: [SINGLE_SCENE / FULL_STORY]
 Requested scene: [H###-S## or ALL]
@@ -122,8 +123,8 @@ Picture rule: VISUALS ONLY. Absolutely no captions, subtitles, titles,
 text overlays, UI, logos, watermarks, readable text or credits in any frame.
 Audio: include exact dialogue/VO, consistent character voices, music,
 ambience and timed sound effects. No improvised lines.
-Read the story file, the requested scene, previous-scene hand-off and
-next-scene hand-off before generation. Preserve all canon and end on the
+Read the complete individual story file, the requested scene, previous-scene hand-off and
+next-scene opening before generation. Preserve all canon and end on the
 required continuity frame. Verify your actual video-rendering capability.
 If you cannot render video, return a clearly labelled prompt package only.
 ```
