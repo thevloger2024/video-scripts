@@ -45,7 +45,6 @@ Speak exactly as written in Hindi, using the same fictional speaker voice profil
 
 ### Continuity in
 Begin from the exact story canon above. This is the opening scene; do not assume prior footage.
-
 ### Continuity out
 Hold on marker shadow.
 
@@ -81,8 +80,7 @@ Speak exactly as written in Hindi, using the same fictional speaker voice profil
 - **Mix / sync:** Dialogue clearly above the music; duck music under speech; synchronize SFX with visible actions; use accurate lip-sync only when the speaker is visibly talking; preserve intentional silence after the key line.
 
 ### Continuity in
-Match the prior scene H021-S05 continuity hand-off; preserve final-frame geography, camera direction, character position, wardrobe, props, lighting and audio tail.
-
+Match the previous scene H021-S01 continuity hand-off; preserve final-frame geography, camera direction, character position, wardrobe, props, lighting and audio tail.
 ### Continuity out
 Pan toward crossing shadows.
 
@@ -118,8 +116,7 @@ Speak exactly as written in Hindi, using the same fictional speaker voice profil
 - **Mix / sync:** Dialogue clearly above the music; duck music under speech; synchronize SFX with visible actions; use accurate lip-sync only when the speaker is visibly talking; preserve intentional silence after the key line.
 
 ### Continuity in
-Match the prior scene H022-S05 continuity hand-off; preserve final-frame geography, camera direction, character position, wardrobe, props, lighting and audio tail.
-
+Match the previous scene H021-S02 continuity hand-off; preserve final-frame geography, camera direction, character position, wardrobe, props, lighting and audio tail.
 ### Continuity out
 Hold for cloud movement.
 
@@ -155,8 +152,7 @@ Speak exactly as written in Hindi, using the same fictional speaker voice profil
 - **Mix / sync:** Dialogue clearly above the music; duck music under speech; synchronize SFX with visible actions; use accurate lip-sync only when the speaker is visibly talking; preserve intentional silence after the key line.
 
 ### Continuity in
-Match the prior scene H023-S05 continuity hand-off; preserve final-frame geography, camera direction, character position, wardrobe, props, lighting and audio tail.
-
+Match the previous scene H021-S03 continuity hand-off; preserve final-frame geography, camera direction, character position, wardrobe, props, lighting and audio tail.
 ### Continuity out
 Follow the marked path.
 
@@ -192,8 +188,7 @@ Speak exactly as written in Hindi, using the same fictional speaker voice profil
 - **Mix / sync:** Dialogue clearly above the music; duck music under speech; synchronize SFX with visible actions; use accurate lip-sync only when the speaker is visibly talking; preserve intentional silence after the key line.
 
 ### Continuity in
-Match the prior scene H024-S05 continuity hand-off; preserve final-frame geography, camera direction, character position, wardrobe, props, lighting and audio tail.
-
+Match the previous scene H021-S04 continuity hand-off; preserve final-frame geography, camera direction, character position, wardrobe, props, lighting and audio tail.
 ### Continuity out
 End in a stable frame that sets up the next scene.
 
