@@ -49,7 +49,7 @@ Audio is a first-class part of every audiovisual script. A complete production p
 - [AI agent and generator matrix](docs/03_AI_AGENT_AND_GENERATOR_MATRIX.md)
 - [Agent routing and prompt protocol](docs/04_AGENT_ROUTING_AND_PROMPT_PROTOCOL.md)
 - [Short-form workflow](docs/05_SHORT_FORM_WORKFLOW.md)
-- [Long-form workflow](docs/06_LONG_FORM_WORKFLOW.md)
+- [Long-form workflow](docs/06_LONG_VIDEO_WORKFLOW.md)
 - [Audio-visual production standard](docs/07_AUDIO_VISUAL_PRODUCTION_STANDARD.md)
 - [Quality gates](docs/08_QUALITY_GATES.md)
 - [Roadmap](docs/09_ROADMAP.md)
