@@ -16,7 +16,7 @@ Never renumber an existing scene without updating the index and all references.
 
 ## Repository lookup
 
-Each story lives in exactly one canonical file under `departments/horror/STORIES/`. Open the full story file first. The scene IDs are distinct headings inside that file. Each story file includes a canon lock and five complete scene blocks.
+All 50 stories live in one canonical library: `departments/horror/STORIES/HORROR-50-STORIES.md`. Open that full library, locate the exact `# H###` story heading, then read its five `## H###-S01` through `## H###-S05` scene blocks. `departments/horror/STORY-INDEX.md` maps story IDs to titles and scene IDs. The story section includes a canon lock and five scene blocks.
 
 ## Required continuity record
 
@@ -31,13 +31,13 @@ After a render, an agent may create a separate private production note outside t
 ## Request handling
 
 ### “Make H012 Scene 03”
-Read `H012` canon, Scene 02 continuity out, Scene 03 block and Scene 04 opening requirement. Generate only `H012-S03`.
+Read `H012` inside `STORIES/HORROR-50-STORIES.md`, then read Scene 02 continuity out, Scene 03 block and Scene 04 opening requirement. Generate only `H012-S03`.
 
 ### “Make the next scene”
 Ask or infer from explicit project/render metadata which story and last-completed scene ID is active. If there is no reliable ID, ask one direct question. Do not assume the most recent story from another conversation.
 
 ### “Make the whole H012 story”
-Read all five scenes and produce them in canonical order. A model may render one clip per call; that still counts as the full-story workflow only after all five clips have been assembled and checked.
+Read all five scenes under the `H012` section of `STORIES/HORROR-50-STORIES.md` and produce them in canonical order. A model may render one clip per call; that still counts as the full-story workflow only after all five clips have been assembled and checked.
 
 ### “Continue H012 after Scene 02”
 Generate `H012-S03`, not an improvised continuation and not Scene 04. If Scene 02 is missing, stop and report the missing asset.
@@ -49,7 +49,7 @@ Use this external hand-off record when transferring between agents or chats:
 | Field | Value |
 |---|---|
 | Story ID | H___ |
-| Canonical file | STORIES/H___-slug.md |
+| Canonical file | departments/horror/STORIES/HORROR-50-STORIES.md |
 | Last completed scene | H___-S__ |
 | Next scene | H___-S__ |
 | Last render filename | [filename] |
