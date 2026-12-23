@@ -1,8 +1,8 @@
-# Horror Story Index — 50 Original Stories
+# Horror Story Index — 100 Original Stories
 
-**Stories:** 50  
-**Scene blocks:** 250  
-**Stable IDs:** H001–H050; each story has S01–S05.  
+**Stories:** 100  
+**Scene blocks:** 500  
+**Stable IDs:** H001–H100; each story has S01–S05.  
 **Canonical source:** one Markdown file per story under `STORIES/`.
 
 Use the exact Story ID and Scene ID when asking an AI to generate video. The linked file is the source of truth for that story's canon, characters, voices, locations, props, palette, dialogue, audio and scene continuity.
@@ -59,6 +59,57 @@ Use the exact Story ID and Scene ID when asking an AI to generate video. The lin
 | [H048](STORIES/H048-the-lantern-on-the-river.md) | नदी पर लालटेन (The Lantern on the River) | A lantern appears to move upstream, but its reflection comes from a rotating beacon tower. |
 | [H049](STORIES/H049-the-second-sunrise.md) | दूसरा सूरज (The Second Sunrise) | Two suns in a glass reflection turn out to be one sunrise reflected by a circular mirror. |
 | [H050](STORIES/H050-the-house-that-waited.md) | घर जो इंतज़ार कर रहा था (The House That Waited) | An empty house rearranges familiar objects to preserve the memory of family gatherings. |
+
+| [H051](STORIES/H051-the-aquarium-of-borrowed-tides.md) | बंद पड़ा Aquarium (The Aquarium of Borrowed Tides) | An empty aquarium reflects an ocean that is no longer there. |
+| [H052](STORIES/H052-window-seven.md) | खिड़की नंबर सात (Window Seven) | One hostel window shows a different season every night. |
+| [H053](STORIES/H053-the-bus-that-came-back-empty.md) | स्कूल बस जो खाली लौटी (The Bus That Came Back Empty) | An empty school bus returns with the sound of a remembered recess. |
+| [H054](STORIES/H054-the-red-umbrella.md) | लाल छतरी (The Red Umbrella) | A red umbrella waits on a bridge for someone who has already gone. |
+| [H055](STORIES/H055-the-whistle-in-the-bamboo-grove.md) | बाँस के जंगल की सीटी (The Whistle in the Bamboo Grove) | A three-note wind whistle guides travellers along a forgotten forest trail. |
+| [H056](STORIES/H056-the-night-sewing-room.md) | रात का सिलाई कमरा (The Night Sewing Room) | An idle sewing machine completes a mentor's unfinished pattern. |
+| [H057](STORIES/H057-the-black-clay-toy.md) | काली मिट्टी का खिलौना (The Black Clay Toy) | A clay bird always turns toward the courtyard where it belongs. |
+| [H058](STORIES/H058-the-mountain-post-office.md) | पहाड़ी डाकघर (The Mountain Post Office) | Blank envelopes arrive at a snowbound post office with no sender. |
+| [H059](STORIES/H059-the-room-suspended-in-air.md) | हवा में तैरता कमरा (The Room Suspended in Air) | A theatre room set rises gently on an old hidden rigging system. |
+| [H060](STORIES/H060-the-voice-beyond-the-well.md) | कुएँ के पार की आवाज़ (The Voice Beyond the Well) | A voice seems to answer from the far side of an empty courtyard well. |
+| [H061](STORIES/H061-the-old-bridge-the-new-shadow.md) | पुराना पुल, नया साया (The Old Bridge, the New Shadow) | A bridge shadow walks ahead until a forgotten lamp is restored. |
+| [H062](STORIES/H062-the-moon-in-the-fish-tank.md) | मछलीघर में चाँद (The Moon in the Fish Tank) | An empty fish tank holds a moon that is hidden from the sky. |
+| [H063](STORIES/H063-the-anklet-no-one-hears.md) | अनसुनी पायल (The Anklet No One Hears) | A silver anklet is heard only in recordings of a silent haveli. |
+| [H064](STORIES/H064-the-clocktower-counting-backward.md) | घंटाघर में उलटी गिनती (The Clocktower Counting Backward) | A clocktower bell counts backward until a stuck gear is released. |
+| [H065](STORIES/H065-the-sealed-sea-window.md) | समुद्र की बंद खिड़की (The Sealed Sea Window) | A sealed coastal window reflects waves from a hidden mirror. |
+| [H066](STORIES/H066-faces-in-the-wax-gallery.md) | मोम के चेहरे (Faces in the Wax Gallery) | Wax figures turn toward an empty pedestal and a forgotten curator. |
+| [H067](STORIES/H067-the-map-that-came-home.md) | घर लौटता नक्शा (The Map That Came Home) | A handmade map keeps returning to the home it depicts. |
+| [H068](STORIES/H068-the-last-bulb-in-the-power-house.md) | बिजली घर का आख़िरी बल्ब (The Last Bulb in the Power House) | A single bulb reflects the streets once lit by an old power station. |
+| [H069](STORIES/H069-the-blue-bench-at-platform-nine.md) | स्टेशन की नीली बेंच (The Blue Bench at Platform Nine) | A warm empty bench remembers a passenger who waited there. |
+| [H070](STORIES/H070-music-from-the-closed-theatre.md) | बंद थिएटर का संगीत (Music from the Closed Theatre) | An empty orchestra pit plays the final phrase of an old rehearsal. |
+| [H071](STORIES/H071-the-glass-forest.md) | काँच के जंगल (The Glass Forest) | A greenhouse of glass leaves moves under reflected light. |
+| [H072](STORIES/H072-the-boat-lost-in-the-fog.md) | धुंध में खोई नाव (The Boat Lost in the Fog) | A boat vanishes into fog, leaving its oars on a dry jetty. |
+| [H073](STORIES/H073-the-room-behind-the-mirror.md) | दर्पण के पीछे का कमरा (The Room Behind the Mirror) | A mirror shows a room missing one chair and the memory behind it. |
+| [H074](STORIES/H074-the-night-bookseller.md) | रात की पुस्तक विक्रेता (The Night Bookseller) | A night bookseller appears in a shop that has been closed for years. |
+| [H075](STORIES/H075-the-tree-growing-on-the-roof.md) | छत पर उगता पेड़ (The Tree Growing on the Roof) | A sapling's shadow reveals roots sleeping beneath a city rooftop. |
+| [H076](STORIES/H076-the-song-of-the-empty-cage.md) | खाली पिंजरे की धुन (The Song of the Empty Cage) | An empty brass cage plays a melody that quiets the garden birds. |
+| [H077](STORIES/H077-the-warm-wall-in-the-cold-room.md) | सर्द कमरे की गर्म दीवार (The Warm Wall in the Cold Room) | A warm wall in a cold cottage keeps the memory of its former family. |
+| [H078](STORIES/H078-the-mailbox-that-opens-at-night.md) | रात में खुलता डाक-बक्सा (The Mailbox That Opens at Night) | A sealed mailbox receives a fresh white flower every night. |
+| [H079](STORIES/H079-the-lamp-across-the-river.md) | नदी के उस पार दीप (The Lamp Across the River) | A lamp's floating reflection is traced to a glass panel by the river. |
+| [H080](STORIES/H080-the-toy-train-station.md) | खिलौना रेल का स्टेशन (The Toy Train Station) | A wooden toy train stops nightly at an empty miniature platform. |
+| [H081](STORIES/H081-the-fourth-door-outside-the-house.md) | घर के बाहर चौथा दरवाज़ा (The Fourth Door Outside the House) | Rain reveals the shadow of a doorway sealed beneath an old wall. |
+| [H082](STORIES/H082-the-sundial-shadow.md) | धूपघड़ी की छाया (The Sundial Shadow) | Moonlight moves a sundial shadow until its mirror is found. |
+| [H083](STORIES/H083-the-mountain-hotel-corridor.md) | पहाड़ी होटल का गलियारा (The Mountain Hotel Corridor) | A mountain hotel's corridor seems to stretch because of a hidden mirror. |
+| [H084](STORIES/H084-the-path-of-paper-boats.md) | कागज़ की नावों का रास्ता (The Path of Paper Boats) | Paper boats glide along a dry lane toward a hidden rainwater channel. |
+| [H085](STORIES/H085-the-garden-of-the-sealed-mansion.md) | बंद हवेली का बाग़ (The Garden of the Sealed Mansion) | Flowers open at night when an old water channel begins to flow. |
+| [H086](STORIES/H086-the-portrait-without-a-face.md) | बिना चेहरे का चित्र (The Portrait Without a Face) | A blank portrait reflects the memories of whoever stands before it. |
+| [H087](STORIES/H087-the-tea-stall-at-midnight.md) | रात की चाय की दुकान (The Tea Stall at Midnight) | Two cups of tea appear nightly in a shuttered roadside stall. |
+| [H088](STORIES/H088-the-sea-beneath-the-stairs.md) | सीढ़ियों के नीचे समुद्र (The Sea Beneath the Stairs) | Surf sounds beneath a hillside staircase lead to a shell collection. |
+| [H089](STORIES/H089-the-disappearing-windows.md) | गायब होती खिड़कियाँ (The Disappearing Windows) | Windows vanish at night and return when the old shutters are found. |
+| [H090](STORIES/H090-the-old-camera-and-the-new-weather.md) | पुराना कैमरा, नया मौसम (The Old Camera and the New Weather) | A vintage camera photographs the weather before it arrives. |
+| [H091](STORIES/H091-the-room-of-silence.md) | चुप्पी का कमरा (The Room of Silence) | A silent room communicates through tiny vibrations and a remembered presence. |
+| [H092](STORIES/H092-the-bell-made-of-ice.md) | बर्फ़ की घंटी (The Bell Made of Ice) | An ice formation rings when a narrow beam of sunlight warms it. |
+| [H093](STORIES/H093-the-roots-of-the-old-tree.md) | पुराने पेड़ की जड़ें (The Roots of the Old Tree) | A banyan's roots trace the outline of a forgotten courtyard doorway. |
+| [H094](STORIES/H094-the-light-in-the-mud-house.md) | मिट्टी के घर की रोशनी (The Light in the Mud House) | Hidden vents make tiny lights move through the walls of an empty mud house. |
+| [H095](STORIES/H095-the-floating-lamp.md) | तैरता हुआ दीप (The Floating Lamp) | A lamp appears to float until its old thread is released. |
+| [H096](STORIES/H096-sunlight-under-the-door.md) | दरवाज़े के नीचे से आती धूप (Sunlight Under the Door) | Sunlight appears under a locked library door at midnight. |
+| [H097](STORIES/H097-the-audience-of-one.md) | खाली मंच का दर्शक (The Audience of One) | One empty theatre chair keeps facing a stage waiting for its final viewer. |
+| [H098](STORIES/H098-the-seven-coloured-fog.md) | सतरंगी धुंध (The Seven-Coloured Fog) | Seven colours of valley mist follow the glow of seven lanterns. |
+| [H099](STORIES/H099-the-bell-of-the-sleeping-city.md) | सोया हुआ शहर का घंटा (The Bell of the Sleeping City) | A tower bell rings only after the entire city has fallen asleep. |
+| [H100](STORIES/H100-the-last-letter-home.md) | आख़िरी चिट्ठी घर तक (The Last Letter Home) | A postman's final letter returns to his satchel until it reaches its true home. |
 
 ## Generation modes
 - **Single scene:** request `H014-S02`; read the linked story file, previous scene continuity out, requested scene, and next scene opening. Render only that scene.
